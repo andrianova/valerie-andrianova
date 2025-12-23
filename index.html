@@ -1,0 +1,208 @@
+<!doctype html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valerie Andrianova  Personal Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="personal-block">
+      <img class="avatar" src="assets/valerie-andrianova-portrait.jpg" alt="Portrait of Valerie Andrianova" />
+      <div class="intro">
+        <h1 class="name">Valerie Andrianova</h1>
+        <p class="role">Team Lead</p>
+        <p class="dept">PyCharm Marketing</p>
+      </div>
+      <!-- Social links -->
+      <nav class="socials" aria-label="Social links">
+        <a class="icon-btn slack-text" href="https://jetbrains.slack.com/team/valerie" target="_blank" rel="noopener noreferrer" aria-label="Slack">
+          Slack
+        </a>
+        <a class="icon-btn linkedin" href="https://www.linkedin.com/in/valerie-andrianova-1172031a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+        </a>
+        <a class="icon-btn instagram" href="https://www.instagram.com/valerie_me" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 3.8 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.8-3.8V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3"/></svg>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="#goal" class="nav-link">Big Goal</a>
+      <a href="#value" class="nav-link">Value & Superpower</a>
+      <a href="#story" class="nav-link">My Story</a>
+      <a href="#projects" class="nav-link">2025 Highlights</a>
+    </nav>
+
+    <section class="section goal" id="goal">
+      <h2>Big Goal</h2>
+
+      <div class="goal-item">
+        <h3 class="goal-title" onclick="toggleGoal(this)">
+          <span class="goal-number">1.</span> Strengthen PyCharm's Position in the Professional Python Market
+          <span class="goal-toggle">▼</span>
+        </h3>
+        <div class="goal-content">
+          <p>
+            Maintain PyCharm's 25%+ share among professional Python developers and expand into new growth areas. Launch a focused campaign — "Professional Coding Experience vs. Vibe Coding" — to clearly communicate the value of a full-featured, reliable IDE over lightweight setups.
+          </p>
+        </div>
+      </div>
+
+      <div class="goal-item">
+        <h3 class="goal-title" onclick="toggleGoal(this)">
+          <span class="goal-number">2.</span> Grow PyCharm's Presence in the VS Code Ecosystem
+          <span class="goal-toggle">▼</span>
+        </h3>
+        <div class="goal-content">
+          <p>
+            Establish a meaningful foothold in the VS Code user base by delivering a compelling PyCharm experience through a plugin or complementary tooling — with the goal of winning a measurable share of that market.
+          </p>
+        </div>
+      </div>
+
+      <div class="goal-item">
+        <h3 class="goal-title" onclick="toggleGoal(this)">
+          <span class="goal-number">3.</span> Make PyCharm the Go-To IDE for New Python Developers
+          <span class="goal-toggle">▼</span>
+        </h3>
+        <div class="goal-content">
+          <p>
+            Partner with educational platforms and universities to position PyCharm as the default learning environment for beginners and secure its adoption in 10 top Python courses on platforms like Coursera and Udemy.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function toggleGoal(element) {
+        const goalItem = element.parentElement;
+        const content = goalItem.querySelector('.goal-content');
+        const toggle = element.querySelector('.goal-toggle');
+
+        goalItem.classList.toggle('collapsed');
+
+        if (goalItem.classList.contains('collapsed')) {
+          content.style.maxHeight = '0';
+          toggle.textContent = '▶';
+        } else {
+          content.style.maxHeight = content.scrollHeight + 'px';
+          toggle.textContent = '▼';
+        }
+      }
+    </script>
+
+    <section class="value-wrapper" id="value">
+      <h2 class="value-main-title">Value & Superpower</h2>
+      <div class="value-grid">
+        <article class="value-card">
+          <div class="value-icon">💡</div>
+          <h3 class="value-card-title">I make complex things feel simple and meaningful.</h3>
+          <p class="value-card-desc">
+            I love taking technical ideas and shaping them into stories that people instantly understand and connect with.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <div class="value-icon">🤝</div>
+          <h3 class="value-card-title">I bring people together to create great work.</h3>
+          <p class="value-card-desc">
+            Collaboration, empathy, and creativity are at the heart of how I lead — I help teams feel supported, inspired, and excited to build something together.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <div class="value-icon">🚀</div>
+          <h3 class="value-card-title">I turn ambitious ideas into real outcomes.</h3>
+          <p class="value-card-desc">
+            I'm energized by big visions, and I'm at my best when transforming them into concrete plans, campaigns, and results that make a difference.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <div class="value-icon">⚡</div>
+          <h3 class="value-card-title">I deliver big projects on tight deadlines.</h3>
+          <p class="value-card-desc">
+            I stay focused and calm under pressure, bringing teams together to ship great work quickly and effectively.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <h2>My Story</h2>
+      <div class="story-text">
+        <p>
+          I'm a product marketing leader with 15+ years at JetBrains, where I've had the joy of helping shape and grow tools like PyCharm, Space, and YouTrack. I love turning complex technology into clear, honest stories that resonate with developers and support real product growth.
+        </p>
+        <p>
+          Over the years, I've worked with amazing cross-functional teams, launched global go-to-market initiatives, and built campaigns that reach millions of developers. Collaboration, creativity, and helping teams do their best work are what motivate me every day.
+        </p>
+        <p>
+          I've also had the chance to speak at events like Devoxx, NDC Oslo, Voxxed Days Zürich, Agile on the Beach, and TEDx — sharing thoughts on agile practices, teamwork, and authentic product communication.
+        </p>
+      </div>
+      <div class="story-gallery">
+        <img src="assets/valerie-story.jpg" alt="Valerie Andrianova speaking at an event" class="story-photo" />
+        <img src="assets/valerie-story-2.jpg" alt="Valerie at a conference" class="story-photo" />
+        <img src="assets/valerie-story-3.jpg" alt="Valerie presenting" class="story-photo" />
+        <img src="assets/valerie-story-5.jpg" alt="Valerie at an event" class="story-photo" />
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <h2>2025 Highlights</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3 class="project-title">PyCharm Unified</h3>
+          <p class="project-desc">Driving the unification of PyCharm Community and PyCharm Professional into a single product to grow the paid user base and expand adoption through free Jupyter Notebook support.</p>
+          <div class="project-video">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/MbauXMc5CtU" title="PyCharm Unified" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="project-links">
+            <a href="https://jetbrains.team/blog/PyCharm_Unified%3A_Current_Business_%26_Marketing_Results#cut" class="project-link" target="_blank" rel="noopener noreferrer">Results</a> ·
+            <a href="https://docs.google.com/presentation/d/1lm2ZHjKgfDwOIl6GGG6eybE9Ix2Gfzm0MhWcBTrcdSw/edit?slide=id.g3ad1c6d97a7_1_107&pli=1#slide=id.g3ad1c6d97a7_1_107" class="project-link" target="_blank" rel="noopener noreferrer">Slides</a>
+          </p>
+        </article>
+
+        <article class="project-card">
+          <h3 class="project-title">Celebrating PyCharm's 15th Birthday</h3>
+          <p class="project-desc">PyCharm is highlighted in the Python Documentary by Cult.Repo with 750K+ views, 28K likes, and 1.5K comments, as well as in the PyCharm Origin video by Cult.Repo.</p>
+          <div class="project-video">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/GfH4QL4VqJ0" title="Python Documentary" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="project-links">
+            <a href="https://www.youtube.com/watch?v=lze9mvqGgUQ" class="project-link" target="_blank" rel="noopener noreferrer">PyCharm Story</a>
+          </p>
+        </article>
+
+        <article class="project-card">
+          <h3 class="project-title">PyCharm for Data Professionals</h3>
+          <p class="project-desc">Expanding PyCharm's reach into the data professional market — including data scientists, data engineers, and ML/AI developers — through the new JetBrains for Data branding and targeted messaging.</p>
+          <div class="project-video">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/t0lCTbAxd5o" title="PyCharm for Data Professionals" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="project-links">
+            <a href="https://www.jetbrains.com/pycharm/data-science/" class="project-link" target="_blank" rel="noopener noreferrer">Landing</a>
+          </p>
+        </article>
+
+        <article class="project-card">
+          <h3 class="project-title">Influencer & Platform Collaborations</h3>
+          <p class="project-desc">Launched the PyCharm LLM course by Jodie Burchell on FreeCodeCamp (11M+ subscribers), achieving 370K views, alongside influencer collaborations that generated 2M+ views for PyCharm highlight videos.</p>
+          <div class="project-video">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Q7mS1VHm3Yw" title="PyCharm LLM Course" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="project-links">
+            <a href="https://lookerstudio.google.com/u/0/reporting/2b4ecf25-ff7d-4ae9-91c4-301ede1ddb2e/page/p_jy3spvpngd" class="project-link" target="_blank" rel="noopener noreferrer">Results</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
